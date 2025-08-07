@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUGESH E</title>
+</head>
+
+<body>
+    <!--  the header tag -->
+    <header>
+        <nav>
+            <H1>SUGESH E</H1>
+
+            <!--  navigation tag -->
+            <a href="indexass1">
+                <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="img" height="100">
+            </a><br><br>
+            <a href="#about ">about</a><br>
+            <a href="#projects ">projects</a><br>
+            <a href="#contact ">contact</a><br>
+    </header>
+    </nav>
+    <!--  mani tag  -->
+    <main>
+
+        <!-- 1 about section  -->
+
+        <section id="about us">
+            <article>
+                <h1>about us</h1>
+                <img src="img/img1.JPG" alt="profile img" width="100">
+                <h3>sugesh E</h3>
+                <h3>sugesh166@gmail.com</h3>
+                <h3>9597967627</h3>
+                <h6>DECE=diploma in electronics and communication of engineering</h6>
+                <h3>address</h3>
+                <p>2 middle street
+                    sithathur
+                    kandachipuram (tk)
+                    villupuram (dk)
+                    pin 605701
+                </p>
+            </article>
+        </section>
+        <!--2 projects section -->
+        <article>
+
+            <section id="projects us">
+                <h1>projects us</h1>
+                <h4>mobile phone detector</h4>
+                <img src="img/mag 2.jpeg" alt="mobile phone detector img">
+                <h4>marriage catering service</h4>
+                <img src="img/img 3.jpeg" alt="marriage catering service img">
+
+        </article>
+        </section>
+        <!-- 3 contact section -->
+        <section id="contact us">
+            <article>
+                <h1>contact us</h1>
+                <label for="name">enter you name</label>
+                <input type="text" name="name" id=" name" placeholder="enter you  first name" required><br><br>
+
+                <label for="">enter you emali</label>
+                <input type="text" name="emali" id="email" placeholder="enter you email"><br><br>
+
+                <label for="">enter yousubject</label>
+                <input type="text" name="subject" id="subject" placeholder="enter you subject "><br><br>
+
+                <label for="">enter you message</label>
+                <textarea name="message" id="" cols="10" rows="10"></textarea><br>
+
+                <button type="submit">submit</button>
+            </article>
+
+        </section>
+    </main>
+    <footer>
+         <p> copyright @ 2025 sugesh166 All rights reserved</p>
+
+    </footer>
+</body>
+
+</html>
